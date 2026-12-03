@@ -80,3 +80,5 @@ Espera a que termine la transferencia y vuelva a aparecer el indicador de comand
 **<ins>[FLASHEAR EL ESP32-S3]</ins>**
 
 Se conecta el ESP32 de la placa XVF3800 al PC y se flashea como cualquier otro ESP32 con ESPhome en Home Assistant. Se utiliza [este código YAML](respeaker-xvf3800.yaml)
+
+A partir de Home Assistant 2026.12, en Sistema >>> Labs hay una nueva opción experimental llamada "Voz de próxima generación". Para poder utilizar las mejoras de este cambio se utiliza [este código YAML mejorado](respeaker-xvf3800-next-generation-voice.yaml)
